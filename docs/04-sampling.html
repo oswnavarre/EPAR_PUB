@@ -1495,11 +1495,11 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoidGFtYW5vX2Zpbml0YSA8LSBm
 <li>Implemente la selección en R.</li>
 <li>¿Qué ventaja tiene el muestreo sistemático sobre el MAS en este contexto?</li>
 </ol></li>
-<li>Una región tiene 500 fincas productoras de cacao distribuidas en tres pisos altitudinales: 200 en zona baja (0-500 m), 180 en zona media (500-1000 m) y 120 en zona alta (&gt; 1000 m). Se quiere una muestra de 50 fincas.
+<li>Una región tiene 500 fincas productoras de cacao: 200 en zona baja, 180 en zona media y 120 en zona alta. Se quiere estimar el rendimiento promedio en kg/ha a partir de una muestra de 50 fincas.
 <ol type="a">
-<li>¿Cuántas fincas corresponden a cada estrato en un muestreo estratificado proporcional?</li>
-<li>Implemente la selección en R con <code>group_by()</code> y <code>slice_sample()</code>.</li>
-<li>Compare el promedio muestral con el poblacional.</li>
+<li>Cree en R una población simulada con un identificador por finca y su zona. Use <code>set.seed(201)</code> y genere los rendimientos con <code>rnorm()</code>. Use medias de 900, 1 050 y 1 150 kg/ha para las zonas baja, media y alta, respectivamente, y una desviación estándar de 100 kg/ha en las tres zonas.</li>
+<li>Calcule cuántas fincas corresponden a cada estrato. Selecciónelas al azar, sin reemplazo, con <code>group_by()</code> y <code>slice_sample()</code>. Compruebe que el tamaño muestral total y los tamaños por zona coincidan con la asignación calculada.</li>
+<li>Compare el promedio de la muestra con el promedio de las 500 fincas simuladas. Indique en qué unidades se mide la diferencia y explique por qué las medias pueden diferir aunque la asignación sea proporcional.</li>
 </ol></li>
 <li>Usando el Teorema Central del Límite:
 <ol type="a">
